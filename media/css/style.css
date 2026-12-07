@@ -54,23 +54,21 @@ nav ul {
     gap: 15px;
     
 }
-
 nav li {
     display: inline-flex;
     flex-direction: row;
     flex-wrap: nowrap;
     justify-content: flex-end;
     align-items: center;
-    color: #F7F3E8;
 }
 nav a {
     padding: 15px;
+    color: #F7F3E8;
 }
-
 nav a:visited {
     color: #F7F3E8;
 }
-.banner-container {
+.home-banner-container {
     width: 100%;
     height: 250px;
 
@@ -81,13 +79,12 @@ nav a:visited {
     display: flex;
     align-items: center;
 }
-.banner img {
+.home-banner-container img {
     display: block;
     max-width: 100%;
     
-    filter: brightness(70%);
 }
-.banner-text-container {
+.home-banner-text-container {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -95,7 +92,7 @@ nav a:visited {
     padding-left: 10%;
     gap: 30px;
 }
-h1 {
+.home-banner-container h1 {
     color: #F7F3E8;
     font-weight: bold;
     font-size: 3rem;
@@ -104,7 +101,7 @@ h1 {
     padding: 0;
     text-shadow: 3px 2px 2px rgba(0,0,0,0.5);
 }
-.banner-text-container p {
+.home-banner-text-container p {
     color: #F7F3E8;
     font-size: 1.2rem;
     text-align: left;
@@ -216,18 +213,116 @@ footer a {
 }
 .menu-content {
     display: flex;
-    flex-direction: column;
     flex-wrap: wrap;
-    justify-content: space-evenly;
+    justify-content: center;
     padding: 1% 5%;
     gap: 30px;
 }
-.entry-title {
+section h1 {
     font-size: 3rem;
+    color: #392115;
+    margin: 0;
+    padding-bottom: 8px;
 }
-.entry-container  {
+.menu-content div > h2 {
+    margin: 0 0 8px;
+    font-size: 1.5rem;
+    color: #F7F3E8;
+}
+.menu-content div > h3 {
+    margin: 0 0 8px;
+    font-size: 1.5rem;
+    color: #F7F3E8;
+}
+section > h2 {
+    font-size: 3rem;
+    color: #392115;
+    margin: 0;
+    padding-bottom: 8px;
+}
+.menu-content ul {
     display: flex;
-    flex-direction: row;
-    flex
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+}
+.menu-content li {
+    background-color: #392115;
+    padding: 15px 20px;
+    max-width: 500px;
     
+    background-color: #392115;
+    padding: 15px;
+    border-radius: 25px;
+}
+.menu-content li > div {
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    gap: 16px;
+
+    border:solid;
+    border-radius: 15px;
+    border-width: 1px;
+    border-color: #F8C955;
+    color : #F7F3E8;
+}
+.menu-content li img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: solid;
+    border-radius: 5px;
+    border-width: 3px;
+    border-color: #F8C955;
+}
+.menu-content p {
+    margin: 0;
+}
+.menu-content span {
+    color: #F8C955;
+}
+.contact-banner-container {
+    width: 100%;
+    height: 250px;
+
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6)),
+    url("/media/img/contact-banner.jpg") center / cover no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.contact-banner-container img {
+    display: block;
+    max-width: 100%;
+    
+}
+.contact-banner-text-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.contact-banner-container h1 {
+    color: #F7F3E8;
+    font-weight: bold;
+    font-size: 3rem;
+    margin: 0;
+    padding: 0;
+    text-shadow: 3px 2px 2px rgba(0,0,0,0.5);
+}
+.contact-banner-text-container p {
+    color: #F7F3E8;
+    font-size: 1.2rem;
+    margin: 0;
+    padding: 0;
+    
+    text-shadow: 3px 2px 2px rgba(0,0,0,0.5);
 }
