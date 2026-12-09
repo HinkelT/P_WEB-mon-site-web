@@ -249,11 +249,8 @@ section > h2 {
     padding: 0;
 }
 .menu-content li {
-    background-color: #392115;
-    padding: 15px 20px;
+    background-color: #663820;
     max-width: 500px;
-    
-    background-color: #392115;
     padding: 15px;
     border-radius: 25px;
 }
@@ -325,4 +322,47 @@ section > h2 {
     padding: 0;
     
     text-shadow: 3px 2px 2px rgba(0,0,0,0.5);
+}
+.contact-content {
+    display: flex;
+    justify-content: center;
+    padding: 1% 5%;
+}
+.contact-content form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+}
+.contact-content fieldset {
+    padding: 0;
+    border: none;
+    width: 500px;
+}
+.contact-content legend{
+    font-size: 1.7rem;
+}
+.contact-content input {
+    width: 100%;
+    height: 2.5rem;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 1.5rem;
+    margin-top: 6px; 
+}
+.contact-content textarea {
+    resize: none;
+    width: 100%;
+    height: 300px;
+    max-height: 300px;
+    font-size: 1.5rem;
+    padding: 12px;
+    min-height: 2.5rem;
+}
+
+.contact-content button {
+    padding: 0 50px;
+    font-size: 1.7rem;
+    font-family: 'Fraunces', sans-serif;
+    height: 2.5rem;
 }
