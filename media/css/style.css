@@ -9,6 +9,12 @@ body {
     color : #392115;
     margin: 0;
     background-color: #FAF6EB;
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+main {
+    flex:1;
 }
 h2 {
     font-size: 2rem;
@@ -31,13 +37,18 @@ a:hover {
     font-weight: 600;
 }
 header {
+    display:flex;
+    justify-content: center;
+    padding: 5px 30px;
+    background-color: #392115;
+}
+header div {
     display: flex;
     justify-content: space-between;
     align-items: center;
     width: 100%;
     height:100px;
-    padding: 5px 30px;
-    background-color: #392115;
+    max-width: 1440px;
 }
 .logo {
     justify-content: flex-start;
@@ -63,6 +74,7 @@ nav li {
 }
 nav a {
     padding: 15px;
+    font-size: 1.3rem;
     color: #F7F3E8;
 }
 nav a:visited {
@@ -77,12 +89,14 @@ nav a:visited {
     url("/media/img/home-banner.png") center / cover no-repeat;
 
     display: flex;
+    justify-content: center;
     align-items: center;
 }
-.home-banner-container img {
-    display: block;
-    max-width: 100%;
-    
+.home-banner-container > div {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 1440px;
 }
 .home-banner-text-container {
     display: flex;
@@ -91,6 +105,7 @@ nav a:visited {
     align-items: flex-start;
     padding-left: 10%;
     gap: 30px;
+    max-width: 1440px;
 }
 .home-banner-container h1 {
     color: #F7F3E8;
@@ -111,12 +126,17 @@ nav a:visited {
     text-shadow: 3px 2px 2px rgba(0,0,0,0.5);
 }
 .home-content {
+    display:flex;
+    justify-content: center;
+}
+.home-content > div {
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
     justify-content: space-evenly;
     padding: 1% 5%;
     gap: 30px;
+    max-width: 1440px;
 }
 .home-introduction {
     display: flex;
@@ -147,10 +167,8 @@ nav a:visited {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-
-
 }
-.signature-dishes-container {
+.signature-dishes ul {
     display: flex;
     flex-direction: row;
     justify-content: space-evenly;
@@ -161,23 +179,27 @@ nav a:visited {
     font-size: 1.1rem;
     color: #F7F3E8;
 }
-.signature-dishes-container li > div {
+.signature-dishes ul li > div {
     background-color: #392115;
     padding: 15px;
     border-radius: 25px;
 }
-.signature-dishes-container li > div > div {
+.signature-dishes ul li > div > div {
     background-color: #392115;
     padding: 15px 20px;
-    max-width: 500px;
-    
+    max-width: 300px;
+    height: 200px;
     border:solid;
     border-radius: 15px;
     border-width: 1px;
     border-color: #F8C955;
 
 }
-.signature-dishes-container p {
+.signature-dishes h3 {
+   padding: 0;
+   margin-top: 0;
+}
+.signature-dishes ul p {
     color: #F7F3E8;
     margin: 0;
 }
@@ -185,12 +207,12 @@ footer {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 15px;
+    padding: 15px 0 0;
 }
 
 footer div {
     width: 100%;
-    max-width: 1728px;
+    max-width: 1440px;
     border-top: 2px solid #392115;
 }
 
@@ -213,10 +235,15 @@ footer a {
 }
 .menu-content {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
+}
+.menu-content > div {
+    display: flex;
+    flex-wrap: wrap;
     padding: 1% 5%;
     gap: 30px;
+
+    max-width: 1440px;
 }
 section h1 {
     font-size: 3rem;
@@ -358,6 +385,7 @@ section > h2 {
     font-size: 1.5rem;
     padding: 12px;
     min-height: 2.5rem;
+    border-radius: 4px;
 }
 
 .contact-content button {
@@ -365,4 +393,37 @@ section > h2 {
     font-size: 1.7rem;
     font-family: 'Fraunces', sans-serif;
     height: 2.5rem;
+    border-radius: 8px;
+    background-color: white;
+}
+.contact-content button:hover  {
+    background-color: #F8C955;
+}
+
+.author-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.author-content > div {
+    max-width: 1440px;
+    padding: 1% 5% 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 50px;
+}
+.author-content img {
+    height: 100%;
+    width: fit-content
+}
+.author-content h1 {
+    font-size: 3rem;
+    margin-top: 0;
+}
+.author-content p {
+    font-size:1.3rem;
+    text-align: justify;
 }
