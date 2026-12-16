@@ -401,7 +401,7 @@ section > h2 {
     border: none;
     width: 500px;
 }
-.contact-content legend{
+.contact-content label{
     font-size: 1.7rem;
 }
 .contact-content input {

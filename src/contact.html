@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="robots" content="noindex, nofollow">
         <title>Contact - Sa Bahay</title>
+        <link rel="icon" type="image/png" href="/media/img/favicon.webp">
         <link rel="stylesheet" type="text/css" href="/media/css/style.css">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
@@ -31,23 +32,20 @@
         <main class="contact-content">
             <form class="contat-form" action="#" method="post">
                 <fieldset>
-                    <legend>Name</legend>
-                        <div class="form-row">
-                            <label for="nom"></label>
-                            <input type="text" id="name" name="name" autocomplete="family-name" required>
-                        </div>
-                </fieldset>
-                <fieldset>
-                    <legend>Email</legend>
                     <div class="form-row">
-                        <label for="email"></label>
-                        <input type="email" id="email" name="email" required>
+                        <label for="nom">Name</label>
+                        <input type="text" id="name" name="name" autocomplete="family-name" required>
                     </div>
                 </fieldset>
                 <fieldset>
-                    <legend>Your message</legend>
                     <div class="form-row">
-                        <label for="message"></label>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </div>
+                </fieldset>
+                <fieldset>
+                    <div class="form-row">
+                        <label for="message">Your message</label>
                         <textarea id="message" name="message" rows="1" required></textarea>
                     </div>
                 </fieldset>
